@@ -22,8 +22,8 @@ Built and maintained by [WillowVibe](https://www.willowvibe.com). Need cited ans
 **Status:** pre-release. What works today: PDF, Markdown and HTML ingestion; local BGE
 embeddings; pgvector storage and cosine search; LLM answers via Ollama Cloud, OpenRouter,
 or Anthropic (configurable model) grounded in retrieved passages with `[n]` citations and
-an explicit refusal; a rate-limited FastAPI service and web UI; a 40-question eval harness;
-a Docker quickstart; and CI. The public demo runs on the free open model
+an explicit refusal; a rate-limited FastAPI service and web UI; a 48-question eval harness
+(40 answerable, 8 unanswerable); a Docker quickstart; and CI. The public demo runs on the free open model
 `inclusionai/ling-3.2-flash` via OpenRouter (answers can take a few seconds; free providers
 may log prompts), with `nvidia/nemotron-3.5-super-vl:free` and then `glm-5.3-flash` on
 Ollama Cloud as fallbacks. If the primary model call fails, the API walks an ordered
@@ -44,6 +44,8 @@ faithfulness (0.97 vs 0.967):
 | Evidence MRR | 0.713 |
 | Citation contains the evidence | 87.5% |
 | Faithfulness (LLM judge) | 0.97 |
+| Refusal accuracy (unanswerable) | pending (`make eval` not yet run on 48-question set) |
+| False refusal rate (answerable) | pending (`make eval` not yet run on 48-question set) |
 
 For free OpenRouter models run `LLM_PROVIDER=openrouter EVAL_MIN_INTERVAL_SECONDS=3.2 make eval` (≈19 calls/min).
 
