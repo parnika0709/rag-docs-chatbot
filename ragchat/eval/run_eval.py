@@ -317,7 +317,7 @@ Corpus: {total_chunks} chunks across the golden files ({per_file}) · k = {resul
 |---|---|---|---|---|---|---|---|---|---|
 {rows}
 
-Reproduce with `make eval` (needs `OLLAMA_API_KEY`, or `OPENROUTER_API_KEY` with LLM_PROVIDER=openrouter, or `ANTHROPIC_API_KEY` with LLM_PROVIDER=anthropic, plus an ingested corpus).
+Reproduce with `make eval` (needs `OLLAMA_API_KEY`, or `OPENROUTER_API_KEY` with LLM_PROVIDER=openrouter, or `COHERE_API_KEY` with LLM_PROVIDER=cohere, or `ANTHROPIC_API_KEY` with LLM_PROVIDER=anthropic, plus an ingested corpus).
 """
 
 
